@@ -31,7 +31,7 @@ async function DettaglioContent({
   whatsappUrl.pathname = "/" + DATI_AGENZIA.whatsapp;
   whatsappUrl.searchParams.set("text", testoWhatsApp);
 
-  const googleMapsUrl = new URL("https://google.com");
+  const googleMapsUrl = new URL("https://maps.google.com");
   googleMapsUrl.searchParams.set(
     "q",
     `${immobile.indirizzo || ""} ${immobile.citta} SV Italia`,
