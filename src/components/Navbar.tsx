@@ -68,12 +68,11 @@ export default function Navbar() {
             <Image
               src="/images/New_lino_2.webp"
               alt="Immobiliare Lino Spotorno"
-              width={200}
-              height={73}
+              width={183}
+              height={126}
               preload
               quality={60}
-              sizes="200px"
-              style={{ width: "auto" }}
+              sizes="(max-width: 768px) 130px, 183px"
               className="h-18 md:h-22 w-auto object-contain"
             />
           </Link>
