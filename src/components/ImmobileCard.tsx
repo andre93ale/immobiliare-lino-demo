@@ -24,11 +24,13 @@ export default function ImmobileCard({ immobile }: { immobile: Immobile }) {
         {immobile.immaginePrincipale && (
           <Image
             src={urlFor(immobile.immaginePrincipale)
-              .width(700)
-              .height(500)
+              .width(600)
+              .height(430)
+              .auto("format")
               .url()}
             alt={immobile.titolo}
             fill
+            quality={65}
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-300"
           />
