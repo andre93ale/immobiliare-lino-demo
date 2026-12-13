@@ -1,0 +1,16 @@
+export const DATI_AGENZIA = {
+  nome: "Immobiliare Lino",
+  titolare: "Ferrando Geom. Mariacristina",
+  indirizzo: "Via Mazzini, 58 - 17028 Spotorno (SV)",
+  telefono: "+39 019 746714",
+  telefonoLink: "+39019746714",
+  whatsapp: "39019746714",
+  email: "info@immobiliarelino.it",
+  pec: "ferrandomariacristina@prontopec.com",
+  piva: "01125730091",
+  cf: "FRRMCR73B57I480K",
+  rea: "SV - 115122",
+  orari: "LUN-DOM: 9.00 - 12.00 / 15.00 - 19.00",
+  giornoChiusura: "CHIUSO: MERCOLEDÌ",
+  portaleEsterno: "https://immobiliare.it",
+};
