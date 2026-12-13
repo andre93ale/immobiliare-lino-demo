@@ -19,7 +19,13 @@ export default function IubendaScripts() {
             siteId: "3351063",
             cookiePolicyId: "34094183",
             lang: "it",
-            storage: { useSiteId: true }
+            storage: { useSiteId: true },
+            banner: {
+              acceptButtonDisplay: true,
+              customizeButtonDisplay: true,
+              rejectButtonDisplay: true,
+              position: "float-top-center"
+            }
           };
         `}
       </Script>
