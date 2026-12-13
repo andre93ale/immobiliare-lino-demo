@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import { getTuttiImmobili, Immobile } from "@/sanity/lib/queries";
 import ImmobileCard from "@/components/ImmobileCard";
 import SearchBar from "@/components/SearchBar";
+import Link from "next/link";
 
 export const metadata = {
   title: "Catalogo Immobili in Vendita e Affitto",
@@ -52,12 +53,12 @@ async function CatalogoRisultati({
           params.citta ||
           params.camere ||
           params.bagni) && (
-          <a
+          <Link
             href="/immobili"
-            className="text-xs font-semibold text-amber-700 hover:text-amber-700 underline"
+            className="text-xs font-semibold text-amber-700 hover:text-amber-800 underline"
           >
             Azzera tutti i filtri
-          </a>
+          </Link>
         )}
       </div>
 
@@ -77,12 +78,18 @@ async function CatalogoRisultati({
             proposte disponibili sulla Riviera Ligure.
           </p>
           <div className="pt-3">
-            <a
-              href="/immobili"
-              className="inline-block bg-amber-600 text-white text-sm font-semibold px-6 py-2.5 rounded-lg hover:bg-amber-700 transition-colors"
-            >
-              Mostra tutti gli immobili
-            </a>
+            {(params.contratto ||
+              params.tipologia ||
+              params.citta ||
+              params.camere ||
+              params.bagni) && (
+              <Link
+                href="/immobili"
+                className="text-xs font-semibold text-amber-700 hover:text-amber-800 underline"
+              >
+                Mostra tutti gli immobili
+              </Link>
+            )}
           </div>
         </div>
       )}

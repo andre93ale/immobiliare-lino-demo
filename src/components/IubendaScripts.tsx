@@ -8,10 +8,9 @@ export default function IubendaScripts() {
 
     (window as any)._iub = (window as any)._iub || [];
     (window as any)._iub.csConfiguration = {
-      siteId: "3351063",
-      cookiePolicyId: "34094183",
+      siteId: 3351063,
+      cookiePolicyId: 34094183,
       lang: "it",
-      storage: { useSiteId: true },
       banner: {
         acceptButtonDisplay: true,
         customizeButtonDisplay: true,
@@ -40,16 +39,14 @@ export default function IubendaScripts() {
         const s = document.createElement("script");
         if (index === 0) s.id = "iubenda-cs-loader";
         s.src = src;
-        s.async = true;
+        s.async = false;
         s.className = "_iub_cs_skip";
         document.body.appendChild(s);
       });
     };
 
-    // Ritardo di 3.5 secondi per preservare LCP/PageSpeed
     const timer = setTimeout(caricaIubenda, 3500);
 
-    // Oppure carica subito alla prima interazione reale dell'utente
     const eventiInterazione = ["scroll", "mousemove", "touchstart", "keydown"];
     eventiInterazione.forEach((ev) =>
       window.addEventListener(ev, caricaIubenda, { once: true, passive: true }),
