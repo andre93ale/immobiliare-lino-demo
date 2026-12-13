@@ -144,19 +144,27 @@ export default function Footer() {
             © {new Date().getFullYear()} AGENZIA IMMOBILIARE LINO — Tutti i
             diritti riservati.
           </p>
-          <div className="flex gap-6">
-            <Link
-              href="/privacy-policy"
-              className="hover:text-white transition-colors"
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href="https://www.iubenda.com/privacy-policy/34094183"
+              className="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed hover:text-white transition-colors"
+              title="Informativa Privacy"
             >
               Privacy Policy
-            </Link>
-            <Link
-              href="/cookie-policy"
-              className="hover:text-white transition-colors"
+            </a>
+            <a
+              href="https://iubenda.com"
+              className="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed hover:text-white transition-colors"
+              title="Cookie Policy"
             >
               Cookie Policy
-            </Link>
+            </a>
+            <button
+              type="button"
+              className="iubenda-cs-preferences-link hover:text-white transition-colors cursor-pointer"
+            >
+              Preferenze Cookie
+            </button>
           </div>
         </div>
       </div>
