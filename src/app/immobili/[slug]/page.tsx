@@ -32,10 +32,8 @@ async function DettaglioContent({
   whatsappUrl.searchParams.set("text", testoWhatsApp);
 
   const googleMapsUrl = new URL("https://google.com");
-  googleMapsUrl.pathname = "/maps/search/";
-  googleMapsUrl.searchParams.set("api", "1");
   googleMapsUrl.searchParams.set(
-    "query",
+    "q",
     `${immobile.indirizzo || ""} ${immobile.citta} SV Italia`,
   );
 
