@@ -84,7 +84,7 @@ export default async function HomePage() {
                 Scopri la nostra storia
               </Link>
               <a
-                href={DATI_AGENZIA.portaleEsterno}
+                href="https://www.immobiliare.it/agenzie-immobiliari/387378/agenzia-lino-spotorno/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm font-semibold text-amber-700 hover:text-amber-800 border border-amber-200 bg-amber-50 px-4 py-3 rounded-lg"
