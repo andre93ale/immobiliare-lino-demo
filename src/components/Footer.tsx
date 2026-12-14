@@ -125,7 +125,7 @@ export default function Footer() {
             </div>
             <div className="pt-2">
               <a
-                href={DATI_AGENZIA.portaleEsterno}
+                href="https://www.immobiliare.it/agenzie-immobiliari/387378/agenzia-lino-spotorno/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-xs font-semibold text-slate-300 border border-slate-700 px-3 py-2 rounded hover:border-amber-500 hover:text-amber-400 transition-colors"
