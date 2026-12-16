@@ -106,13 +106,16 @@ export default function GTranslate() {
   };
 
   return (
-    <div ref={menuRef} className="relative z-50 shrink-0 notranslate">
+    <div
+      ref={menuRef}
+      className="relative z-50 shrink-0 notranslate h-7 min-w-28 flex items-center justify-end"
+    >
       <div id="gt-hidden-wrapper" className="hidden" />
 
       <button
         type="button"
         onClick={() => setAperto(!aperto)}
-        className="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded px-2.5 py-1 text-xs font-medium transition-colors cursor-pointer"
+        className="h-7 flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded px-2.5 text-xs font-medium transition-colors cursor-pointer"
       >
         <BandieraSVG code={linguaAttiva.code} />
         <span>{linguaAttiva.label}</span>

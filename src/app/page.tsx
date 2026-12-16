@@ -19,7 +19,7 @@ export default async function HomePage() {
           fill
           preload
           fetchPriority="high"
-          quality={60}
+          quality={55}
           sizes="100vw"
           className="object-cover"
         />
@@ -51,7 +51,7 @@ export default async function HomePage() {
               src="/images/LINOFOTO06.webp"
               alt="Sede Immobiliare Lino Spotorno"
               fill
-              quality={75}
+              quality={60}
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
             />
