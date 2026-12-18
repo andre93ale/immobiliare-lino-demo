@@ -19,9 +19,11 @@ async function DettaglioContent({
     notFound();
   }
 
-  const prezzoFormattato = immobile.prezzo
-    ? `€ ${immobile.prezzo.toLocaleString("it-IT")}`
-    : "Trattativa / A Richiesta";
+  const prezzoFormattato = immobile.venduto
+    ? "Venduto"
+    : immobile.prezzo
+      ? `€ ${immobile.prezzo.toLocaleString("it-IT")}`
+      : "Trattativa / A Richiesta";
 
   const testoWhatsApp = `Buongiorno, vorrei ricevere maggiori informazioni sull'immobile: ${immobile.titolo}${
     immobile.riferimento ? ` (Rif. ${immobile.riferimento})` : ""
@@ -89,7 +91,11 @@ async function DettaglioContent({
         </div>
 
         <div className="flex flex-col items-start lg:items-end gap-3">
-          <div className="text-2xl sm:text-3xl font-extrabold text-amber-700">
+          <div
+            className={`text-2xl sm:text-3xl font-extrabold ${
+              immobile.venduto ? "text-red-700" : "text-amber-700"
+            }`}
+          >
             {prezzoFormattato}
           </div>
           <ImmobileActions

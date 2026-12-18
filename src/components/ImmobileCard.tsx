@@ -4,9 +4,11 @@ import { Immobile, urlFor } from "@/sanity/lib/queries";
 import { DATI_AGENZIA } from "@/data/agenzia";
 
 export default function ImmobileCard({ immobile }: { immobile: Immobile }) {
-  const prezzoFormattato = immobile.prezzo
-    ? `€ ${immobile.prezzo.toLocaleString("it-IT")}`
-    : "A Richiesta";
+  const prezzoFormattato = immobile.venduto
+    ? "Venduto"
+    : immobile.prezzo
+      ? `€ ${immobile.prezzo.toLocaleString("it-IT")}`
+      : "A Richiesta";
 
   const messaggioWhatsApp = encodeURIComponent(
     `Buongiorno, sarei interessato all'immobile: ${immobile.titolo}${
