@@ -123,7 +123,7 @@ export default function GTranslate() {
       </button>
 
       {aperto && (
-        <div className="absolute right-0 mt-1.5 w-36 bg-slate-900 border border-slate-700 rounded-lg shadow-xl py-1 z-50">
+        <div className="absolute top-full right-0 mt-1.5 w-36 bg-slate-900 border border-slate-700 rounded-lg shadow-xl py-1 z-50">
           {LINGUE.map((lingua) => (
             <button
               key={lingua.code}
