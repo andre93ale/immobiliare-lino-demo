@@ -32,7 +32,7 @@ export default function ImmobileCard({ immobile }: { immobile: Immobile }) {
               .url()}
             alt={immobile.titolo}
             fill
-            quality={60}
+            quality={50}
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-300"
           />

@@ -71,7 +71,7 @@ export default function Navbar() {
               width={183}
               height={126}
               preload
-              quality={60}
+              quality={50}
               sizes="(max-width: 768px) 130px, 183px"
               className="h-18 md:h-22 w-auto object-contain"
             />

@@ -19,7 +19,7 @@ export default async function HomePage() {
           fill
           preload
           fetchPriority="high"
-          quality={55}
+          quality={50}
           sizes="100vw"
           className="object-cover"
         />
