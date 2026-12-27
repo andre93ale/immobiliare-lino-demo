@@ -19,6 +19,10 @@ export const metadata: Metadata = {
   },
   description:
     "Dal 1986 vendite, affitti, case vacanze e valutazioni immobiliari gratuite a Spotorno, Noli, Bergeggi, Savona e in tutta la Riviera Ligure.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function RootLayout({
