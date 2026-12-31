@@ -24,9 +24,9 @@ export default function Footer() {
   return (
     <footer className="bg-slate-900 text-slate-300 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 text-center md:text-left">
           {/* Colonna 1: Logo & FIMAA */}
-          <div className="space-y-4">
+          <div className="space-y-4 flex flex-col items-center md:items-start">
             <Image
               src="/images/New_lino_5_white.webp"
               alt="Agenzia Immobiliare Lino"
@@ -40,7 +40,7 @@ export default function Footer() {
               Esperienza, passione e affidabilità nel settore immobiliare a
               Spotorno e nella Riviera delle Palme dal 1986.
             </p>
-            <div className="pt-2 flex items-center gap-3">
+            <div className="pt-2 flex flex-col md:flex-row items-center justify-center md:justify-start gap-2 md:gap-3">
               <Image
                 src="/images/FIMAA.png"
                 alt="Associato F.I.M.A.A."
@@ -125,7 +125,7 @@ export default function Footer() {
             </div>
             <div className="pt-2">
               <a
-                href="https://www.immobiliare.it/agenzie-immobiliari/387378/agenzia-lino-spotorno/"
+                href="https://immobiliare.it"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-xs font-semibold text-slate-300 border border-slate-700 px-3 py-2 rounded hover:border-amber-500 hover:text-amber-400 transition-colors"
@@ -138,15 +138,15 @@ export default function Footer() {
       </div>
 
       {/* Bottom Bar Copyright */}
-      <div className="border-t border-slate-800 bg-slate-950/60 py-5 px-4 text-xs text-slate-400">
+      <div className="border-t border-slate-800 bg-slate-950/60 py-5 px-4 text-xs text-slate-400 text-center sm:text-left">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
           <p>
             © {new Date().getFullYear()} AGENZIA IMMOBILIARE LINO — Tutti i
             diritti riservati.
           </p>
-          <div className="flex flex-wrap items-center gap-4">
+          <div className="flex flex-wrap justify-center sm:justify-end items-center gap-4">
             <a
-              href="https://www.iubenda.com/privacy-policy/34094183"
+              href="https://iubenda.com"
               className="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed hover:text-white transition-colors"
               title="Informativa Privacy"
             >
