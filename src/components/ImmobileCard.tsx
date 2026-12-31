@@ -26,13 +26,14 @@ export default function ImmobileCard({ immobile }: { immobile: Immobile }) {
         {immobile.immaginePrincipale && (
           <Image
             src={urlFor(immobile.immaginePrincipale)
-              .width(600)
-              .height(430)
+              .width(800)
+              .height(570)
+              .quality(75)
               .auto("format")
               .url()}
             alt={immobile.titolo}
             fill
-            quality={50}
+            unoptimized
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-300"
           />
@@ -106,7 +107,7 @@ export default function ImmobileCard({ immobile }: { immobile: Immobile }) {
             Email
           </a>
           <a
-            href={`https://wa.me{DATI_AGENZIA.whatsapp}?text=${messaggioWhatsApp}`}
+            href={`https://wa.me/${DATI_AGENZIA.whatsapp}?text=${messaggioWhatsApp}`}
             target="_blank"
             rel="noopener noreferrer"
             className="text-center py-2 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 transition-colors"
